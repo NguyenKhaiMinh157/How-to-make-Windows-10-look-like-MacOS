@@ -910,6 +910,10 @@ Your Windows installation can now feature:
 - A customized wallpaper and color scheme.
 
 The purpose of this project is simple:
+**Preview:
+
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/66d49a05-ed87-4881-aa0c-f4a3946fcc5b" />
+
 
 **Keep Windows. Enjoy the macOS look.**
 
